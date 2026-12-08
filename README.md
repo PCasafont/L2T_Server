@@ -28,7 +28,7 @@ You can run either `gradle distZip` to generate a zip with all the necessary fil
 ## Authors
 
 * **L2j Team**
-* **Pere** - *Main fork author* - [PCasafont](https://github.com/PurpleBooth)
+* **Pere** - *Main fork author* - [PCasafont](https://github.com/PCasafont)
 * **Lastravel** - *Contributed for 5 years* - [lastravel](https://github.com/lastravel)
 * **Inia** - *New project maintainer* - [Inia68](https://github.com/Inia68)
 

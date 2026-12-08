@@ -1,5 +1,0 @@
-rootProject.name = 'L2T_Server'
-include 'game'
-include 'login'
-include 'common'
-
